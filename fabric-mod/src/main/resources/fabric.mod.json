@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsemod",
+  "version": "${version}",
+  "name": "Pulse Mod",
+  "description": "Визуальные эффекты в стиле Pulse Visuals: пульсирующее кольцо здоровья, FPS/координаты на HUD.",
+  "authors": ["Qwen"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.example.pulsemod.PulseModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
