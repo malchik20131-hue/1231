@@ -1,0 +1,9 @@
+mod/build/
+mod/.gradle/
+mod/run/
+fabric-mod/.gradle/
+fabric-mod/build/
+fabric-mod/run/
+mod/.gradle/
+mod/run/
+fabric-mod/build.log
